@@ -64,7 +64,7 @@ Os filmes consultados podem conter informações como:
 
 1. Clone este repositório:
 ```bash
-git clone <URL_DO_REPOSITORIO>
+git clone https://github.com/GuilhermeMonni/screennow.git
 ```
 
 2. Abra o projeto na IDE de sua preferência.
